@@ -1,5 +1,9 @@
 # Mikhail Davis
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3200&pause=1200&color=2E86AB&center=true&vCenter=true&width=600&lines=Economist+by+day.;Systems+builder+by+night.;Single-file+PHP%2FSQLite%2C+zero+dependencies.;Nothing+ships+without+an+honesty+label." alt="Typing SVG" />
+</p>
+
 By training I'm an economist — I spend my days thinking in incentives, tradeoffs, and the gap between a model and the thing it's modeling. By night (and most weekends), I build the software I wish existed: single-file PHP/SQLite systems — zero-dependency monoliths you can read top to bottom, deploy to a $5/month box, and actually trust, because there's nowhere for complexity to hide.
 
 I run this practice under a personal discipline I call the **Gödel-Unified Council**: a standing rule that nothing gets called "done" until its scope is written down and its actual state is labeled honestly — not aspirationally. An economist's instinct for not confusing the model with reality turns out to transfer pretty well to software.
@@ -21,6 +25,12 @@ I run this practice under a personal discipline I call the **Gödel-Unified Coun
 
 <a id="by-the-numbers"></a>
 ## By the numbers
+
+![Repos](https://img.shields.io/badge/Repos-151-blue?style=for-the-badge)
+![Active](https://img.shields.io/badge/Active%20own%20work-71-informational?style=for-the-badge)
+![Archived](https://img.shields.io/badge/Archived%2Fretired-43-lightgrey?style=for-the-badge)
+![Forks](https://img.shields.io/badge/Forks-37-green?style=for-the-badge)
+![PHP share](https://img.shields.io/badge/PHP-57%2F71%20active-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 | | |
 |---|---|
