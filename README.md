@@ -152,16 +152,18 @@ Single-file PHP/SQLite app that watches its own host and prices what it costs to
 <a id="how-i-label-status"></a>
 ## How I label status
 
-Across these projects I use a consistent evidence scale instead of calling everything "done":
+Across these projects I use a consistent evidence scale instead of calling everything "done" — the same discipline an economist applies to a model: state what you're confident about, flag what you're not, and don't let one quietly inflate into the other.
 
-| Label | Meaning |
-|---|---|
-| **Concept** | Problem and proposed scope are documented. |
-| **Prototype** | A limited workflow can be demonstrated. |
-| **Runnable** | Installation and basic operation are documented. |
-| **Verified** | Core workflows and failure cases have recorded results. |
-| **Deployed** | A running deployment exists and its scope is stated. |
-| **Adopted** | Real practitioners use it, with shareable evidence. |
+| Label | Meaning | What it does *not* claim |
+|---|---|---|
+| **Concept** | Problem and proposed scope are documented. | Code may not exist yet. |
+| **Prototype** | A limited workflow can be demonstrated. | Not hardened, not tested against edge cases — built to show the idea works, not to survive contact with real use. |
+| **Runnable** | Installation and basic operation are documented. | Hasn't been exercised against failure modes, bad input, or load. |
+| **Verified** | Core workflows and failure cases have recorded results. | Isn't necessarily running anywhere outside a dev environment. |
+| **Deployed** | A running deployment exists and its scope is stated. | Doesn't mean anyone other than me depends on it yet. |
+| **Adopted** | Real practitioners use it, with shareable evidence. | The ceiling of the scale — evidence of outside use, not just outside interest. |
+
+A project only moves up a label when there's something concrete to point to — a test result, a running instance, a user — not because it feels basically done. Most of what's above sits somewhere between **Runnable** and **Verified**; **Adopted** is intentionally rare, because it's the one label I can't award to myself.
 
 ---
 *This page and the project list above were last reviewed 2026-12-07.*
