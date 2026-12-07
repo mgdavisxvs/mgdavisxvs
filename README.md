@@ -1,6 +1,8 @@
 # Mikhail Davis
 
-I build single-file PHP/SQLite systems and tools — zero-dependency monoliths that are easy to deploy, inspect, and reason about. Most of this work is organized under a personal engineering practice I call the **Gödel-Unified Council**: a consistent discipline for scoping, documenting, and honestly labeling how finished something actually is before calling it done.
+By training I'm an economist — I spend my days thinking in incentives, tradeoffs, and the gap between a model and the thing it's modeling. By night (and most weekends), I build the software I wish existed: single-file PHP/SQLite systems — zero-dependency monoliths you can read top to bottom, deploy to a $5/month box, and actually trust, because there's nowhere for complexity to hide.
+
+I run this practice under a personal discipline I call the **Gödel-Unified Council**: a standing rule that nothing gets called "done" until its scope is written down and its actual state is labeled honestly — not aspirationally. An economist's instinct for not confusing the model with reality turns out to transfer pretty well to software.
 
 ## Featured projects
 
