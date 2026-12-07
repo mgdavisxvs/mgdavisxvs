@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3200&pause=1200&color=2E86AB&center=true&vCenter=true&width=600&lines=Economist+by+day.;Systems+builder+by+night.;Single-file+PHP%2FSQLite%2C+zero+dependencies.;Nothing+ships+without+an+honesty+label." alt="Typing SVG" />
 </p>
 
-By training I'm an economist — I spend my days thinking in incentives, tradeoffs, and the gap between a model and the thing it's modeling. By night (and most weekends), I build the software I wish existed: single-file PHP/SQLite systems — zero-dependency monoliths you can read top to bottom, deploy to a $5/month box, and actually trust, because there's nowhere for complexity to hide.
+By training I'm an economist — I spend my days thinking in incentives, tradeoffs, and the gap between a model and the thing it's modeling. By night (and most weekends), I build the software I wish existed: single-file PHP/SQLite systems — zero-dependency monoliths you can read top to bottom, deploy on modest hosting, and trust, since the architecture leaves little room for complexity to hide.
 
 I run this practice under a personal discipline I call the **Gödel-Unified Council**: a standing rule that nothing gets called "done" until its scope is written down and its actual state is labeled honestly — not aspirationally. An economist's instinct for not confusing the model with reality turns out to transfer pretty well to software.
 
