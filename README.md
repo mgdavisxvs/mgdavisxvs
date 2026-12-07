@@ -8,7 +8,7 @@ By training I'm an economist — I spend my days thinking in incentives, tradeof
 
 I run this practice under a personal discipline I call the **Gödel-Unified Council**: a standing rule that nothing gets called "done" until its scope is written down and its actual state is labeled honestly — not aspirationally. An economist's instinct for not confusing the model with reality turns out to transfer pretty well to software.
 
-**Jump to:** [Stack](#stack) · [By the numbers](#by-the-numbers) · [Featured projects](#featured-projects) · [How I label status](#how-i-label-status)
+**Jump to:** [Stack](#stack) · [Activity](#activity) · [By the numbers](#by-the-numbers) · [Featured projects](#featured-projects) · [How I label status](#how-i-label-status)
 
 <a id="stack"></a>
 ## Stack
@@ -22,6 +22,13 @@ I run this practice under a personal discipline I call the **Gödel-Unified Coun
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+<a id="activity"></a>
+## Activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mgdavisxvs&hide_border=true&theme=default" alt="GitHub streak stats" />
+</p>
 
 <a id="by-the-numbers"></a>
 ## By the numbers
