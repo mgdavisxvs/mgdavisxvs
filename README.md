@@ -59,27 +59,14 @@ An economist's bias: minimize the number of moving parts you have to model. One 
 ## Featured projects
 
 <details open>
-<summary><strong>🏛️ pharos</strong> — environment-awareness & energy-cost intelligence engine</summary>
+<summary><strong>🏗️ g7</strong> — GC Commander V7, a self-hosted ERP for general contractors</summary>
 <br>
 
-Single-file PHP/SQLite app that watches its own host and prices what it costs to run. Zero Composer dependencies.
-- 8 operational panels: system health, capabilities, cost-of-compute, workload router, bottlenecks, alerts, dispatch queue, operations
-- 51-jurisdiction energy-cost + CO₂e model, with bill import gated by tally-stick reconciliation (refuses a rate the bill itself contradicts)
-- Local-inference economics for Ollama: $/MTok marginal vs. loaded cost, CO₂e/MTok, break-even duty cycle against a cloud price sheet
-- Every value carries a confidence label — `measured`, `inferred`, `manual`, or `unknown` — and the system never silently upgrades one
+- Roughly 1,400 feature modules across estimating, PM, contracts, scheduling, finance, and procurement
+- Python/ONNX sidecar for inference work the PHP core delegates out
+- Its own evidence-labeling and PHPUnit testing conventions, the same spirit as the GUC scale below
 
-[→ github.com/mgdavisxvs/pharos](https://github.com/mgdavisxvs/pharos)
-</details>
-
-<details>
-<summary><strong>⚙️ forge-apexmd</strong> — a DSL compiler and codegen toolchain</summary>
-<br>
-
-- 219 modules, 40 codegen targets
-- Hand-rolled DSL with its own compiler pipeline
-- Ships a web IDE and an LSP server, so editors get real completions against the DSL
-
-[→ github.com/mgdavisxvs/forge-apexmd](https://github.com/mgdavisxvs/forge-apexmd)
+[→ github.com/mgdavisxvs/g7](https://github.com/mgdavisxvs/g7)
 </details>
 
 <details>
@@ -108,6 +95,17 @@ Built around a real public-works workflow: permits in, inspections out.
 </details>
 
 <details>
+<summary><strong>⚙️ forge-apexmd</strong> — a DSL compiler and codegen toolchain</summary>
+<br>
+
+- 219 modules, 40 codegen targets
+- Hand-rolled DSL with its own compiler pipeline
+- Ships a web IDE and an LSP server, so editors get real completions against the DSL
+
+[→ github.com/mgdavisxvs/forge-apexmd](https://github.com/mgdavisxvs/forge-apexmd)
+</details>
+
+<details>
 <summary><strong>🧩 mged</strong> — Project Hub, a pluggable control plane</summary>
 <br>
 
@@ -130,23 +128,25 @@ Built around a real public-works workflow: permits in, inspections out.
 </details>
 
 <details>
-<summary><strong>🏗️ g7</strong> — GC Commander V7, a self-hosted ERP for general contractors</summary>
-<br>
-
-- Roughly 1,400 feature modules across estimating, PM, contracts, scheduling, finance, and procurement
-- Python/ONNX sidecar for inference work the PHP core delegates out
-- Its own evidence-labeling and PHPUnit testing conventions, the same spirit as the GUC scale below
-
-[→ github.com/mgdavisxvs/g7](https://github.com/mgdavisxvs/g7)
-</details>
-
-<details>
 <summary><strong>📋 campaign</strong> — VIGIL ("40 Dayz & 40 Nightz")</summary>
 <br>
 
 A small, focused PHP/SQLite project tracker — proof that not everything here needs to be a monolith.
 
 [→ github.com/mgdavisxvs/campaign](https://github.com/mgdavisxvs/campaign)
+</details>
+
+<details>
+<summary><strong>🏛️ pharos</strong> — environment-awareness & energy-cost intelligence engine</summary>
+<br>
+
+Single-file PHP/SQLite app that watches its own host and prices what it costs to run. Zero Composer dependencies.
+- 8 operational panels: system health, capabilities, cost-of-compute, workload router, bottlenecks, alerts, dispatch queue, operations
+- 51-jurisdiction energy-cost + CO₂e model, with bill import gated by tally-stick reconciliation (refuses a rate the bill itself contradicts)
+- Local-inference economics for Ollama: $/MTok marginal vs. loaded cost, CO₂e/MTok, break-even duty cycle against a cloud price sheet
+- Every value carries a confidence label — `measured`, `inferred`, `manual`, or `unknown` — and the system never silently upgrades one
+
+[→ github.com/mgdavisxvs/pharos](https://github.com/mgdavisxvs/pharos)
 </details>
 
 <a id="how-i-label-status"></a>
